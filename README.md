@@ -1,17 +1,25 @@
-UGVR patch for Generations Deep - v14
+UGVR patch for Generations Deep - Test
 
 INSTALL (game folder = the folder with the game .exe)
- extract to game folder 
+ extract zip into game folder 
 
 Controls
 -
 A = Interact
-B = 
+
+B = Reload (?)
+
 Y= Inventory
-X= 
+
+X= Heal
+
 LT= Aim
+
 RT = Fire
+
 L3 = Sprint
+
+R3 = Crouch
 
   [WEAPON_OPTIONS]
   aim_with_hand_when_armed=true  with a weapon out, aiming (and walking direction) follows the
@@ -36,9 +44,12 @@ L3 = Sprint
   holsters=true      right hand + grip at a body spot pulls out a quick slot (buzz when in a zone):
                        right hip = slot 1, over right shoulder = slot 2,
                        left hip = slot 3, chest = slot 4
+                       
   [CHEAT_OPTIONS]
+  
   infinite_health=true  health is kept full
   infinite_ammo=true    the loaded magazine is kept full (no reloading needed)
+  
   [COMBO_OPTIONS]  press both buttons together
   
   **combo_grip_x_action="journal"**
