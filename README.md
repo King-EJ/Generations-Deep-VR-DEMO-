@@ -1,4 +1,4 @@
-UGVR patch for Generations Deep - Test
+UGVR patch for Generations Deep - Test [Godot Engine]
 
 INSTALL (game folder = the folder with the game .exe)
  extract zip into game folder 
