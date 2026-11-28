@@ -1,7 +1,13 @@
 UGVR patch for Generations Deep - Test [Godot Engine]
 
 INSTALL (game folder = the folder with the game .exe)
- extract zip into game folder 
+ extract zip into game folder add --rendering-driver d3d12 to a shortcut if game lags or crashes
+
+ [**Launch_VR_or_Flat.bat**
+ It asks you to pick:
+V: turns the VR mod on and starts the game in VR.
+F: turns the VR mod off and starts the game normally on your monitor.
+Q: quits without starting.]
 
 Controls
 -
